@@ -127,25 +127,26 @@ ICON_DOWNLOAD = """<path d="M9 2.5 V11.5 M5.5 8.5 L9 12 L12.5 8.5" stroke="{acce
 ICON_SUBTITLE = """<rect x="2" y="3.5" width="14" height="11" rx="2.2" stroke="{accent}" stroke-width="1.45"/>
       <path d="M5 9.5 H9.5 M11.5 9.5 H13 M5 12 H7.2 M9.2 12 H13" stroke="{accent}" stroke-width="1.45" stroke-linecap="round"/>"""
 
-ICON_WATCH = """<path d="M2.5 5.2 C2.5 4.2 3.3 3.4 4.3 3.4 H7.4 L9 5 H13.7 C14.7 5 15.5 5.8 15.5 6.8 V13.2 C15.5 14.2 14.7 15 13.7 15 H4.3 C3.3 15 2.5 14.2 2.5 13.2 Z" stroke="{accent}" stroke-width="1.45" stroke-linejoin="round"/>
-      <circle cx="9" cy="10" r="1.8" fill="{accent}"/>"""
+ICON_ZEROG = """<circle cx="9" cy="9" r="6.2" stroke="{accent}" stroke-width="1.4" stroke-dasharray="2.4 2.2"/>
+      <polygon points="9,4.2 13,9 9,13.8 5,9" fill="{accent}" fill-opacity="0.2" stroke="{accent}" stroke-width="1.35" stroke-linejoin="round"/>
+      <circle cx="9" cy="9" r="1.4" fill="{accent}"/>"""
 
 PROJECTS = [
     {
-        "slug": "clearview",
-        "repo": "swttttt/ClearViewBlocker",
-        "title": "ClearViewBlocker",
+        "slug": "zerog",
+        "repo": "swttttt/ZeroG-AGY-Toolkit",
+        "title": "ZeroG-AGY-Toolkit",
         "side": "left",
         "row": 0,
-        "kind": "MV3",
-        "default_tag": "v0.2.0",
-        "default_stars": 4,
-        "default_lang": "JavaScript",
-        "desc_en": "Privacy-first YouTube & web ad blocker for Chromium & Firefox.",
-        "desc_zh": "轻量零遥测 · 油管与网页广告屏蔽及跟踪拦截扩展",
-        "tag_label": "Zero Telemetry",
-        "accent_key": "teal",
-        "icon_svg": ICON_SHIELD,
+        "kind": "PINNED",
+        "default_tag": "v0.4.0",
+        "default_stars": 0,
+        "default_lang": "TypeScript",
+        "desc_en": "Local-first enhancement toolkit for Google Antigravity IDE.",
+        "desc_zh": "Google Antigravity 本地增强工具箱 · 额度、上下文与窗口增强",
+        "tag_label": "Local-First",
+        "accent_key": "accent2",
+        "icon_svg": ICON_ZEROG,
     },
     {
         "slug": "tgdl",
@@ -164,10 +165,26 @@ PROJECTS = [
         "icon_svg": ICON_DOWNLOAD,
     },
     {
+        "slug": "clearview",
+        "repo": "swttttt/ClearViewBlocker",
+        "title": "ClearViewBlocker",
+        "side": "left",
+        "row": 1,
+        "kind": "MV3",
+        "default_tag": "v0.2.0",
+        "default_stars": 4,
+        "default_lang": "JavaScript",
+        "desc_en": "Privacy-first YouTube & web ad blocker for Chromium & Firefox.",
+        "desc_zh": "轻量零遥测 · 油管与网页广告屏蔽及跟踪拦截扩展",
+        "tag_label": "Zero Telemetry",
+        "accent_key": "teal",
+        "icon_svg": ICON_SHIELD,
+    },
+    {
         "slug": "easysub",
         "repo": "llwhitecola/EasySub",
         "title": "EasySub",
-        "side": "left",
+        "side": "right",
         "row": 1,
         "kind": "GUI",
         "default_tag": "v1.9.11",
@@ -176,24 +193,8 @@ PROJECTS = [
         "desc_en": "Zero-friction Windows bilingual ASS & Blu-ray PGS subtitle studio.",
         "desc_zh": "零门槛双语字幕工坊 · 声波打轴 · AI 精翻 · 蓝光 SUP 压制",
         "tag_label": "Subtitle Studio",
-        "accent_key": "accent2",
-        "icon_svg": ICON_SUBTITLE,
-    },
-    {
-        "slug": "plutofish-watch",
-        "repo": "xifofo/plutofish-watch",
-        "title": "plutofish-watch",
-        "side": "right",
-        "row": 1,
-        "kind": "APP",
-        "default_tag": "v0.1.38",
-        "default_stars": 1,
-        "default_lang": "TypeScript",
-        "desc_en": "Desktop directory watcher with dedupe, sync & ED2K verification.",
-        "desc_zh": "目录监控桌面客户端 · 递归监控 · 历史补传与内容查重",
-        "tag_label": "Desktop Sync",
         "accent_key": "emerald",
-        "icon_svg": ICON_WATCH,
+        "icon_svg": ICON_SUBTITLE,
     },
 ]
 
@@ -230,6 +231,12 @@ def fetch_project_metrics(project: dict, token: str | None, offline: bool) -> di
         )
         if isinstance(rel_data, list) and rel_data and rel_data[0].get("tag_name"):
             tag = str(rel_data[0]["tag_name"])
+        else:
+            tag_data = github_get_json(
+                f"https://api.github.com/repos/{project['repo']}/tags?per_page=1", token
+            )
+            if isinstance(tag_data, list) and tag_data and tag_data[0].get("name"):
+                tag = str(tag_data[0]["name"])
     return {**project, "stars": stars, "lang": lang, "tag": tag}
 
 
@@ -411,6 +418,10 @@ def make_project_card(mode: str, proj: dict) -> str:
     badge = f"{proj['kind']} · {proj['tag']}"
     badge_w = int(len(badge) * 6.3 + 18)
     badge_x = x0 + card_w - 22 - badge_w - 18
+    is_pinned = proj["kind"] == "PINNED"
+    pill_bg = icon_bg if is_pinned else t["pill_bg"]
+    pill_border = icon_border if is_pinned else t["pill_border"]
+    pill_text = accent if is_pinned else t["pill_text"]
 
     e_title = xml_escape(proj["title"])
     e_repo = xml_escape(proj["repo"])
@@ -419,7 +430,19 @@ def make_project_card(mode: str, proj: dict) -> str:
     e_desc_zh = xml_escape(proj["desc_zh"])
     e_lang = xml_escape(lang)
     e_tag_label = xml_escape(proj["tag_label"])
-    stars_str = f"★ {proj['stars']}"
+    if proj["stars"] > 0:
+        stars_str = xml_escape(f"★ {proj['stars']}")
+        right_meta = (
+            f'<tspan fill="{t["star"]}" font-weight="600">{stars_str}</tspan>'
+            f'<tspan dx="6" fill="{t["ink_subtle"]}">·</tspan>'
+            f'<tspan dx="6">{e_tag_label}</tspan>'
+        )
+    else:
+        right_meta = (
+            f'<tspan fill="{accent}" font-weight="500">Flagship</tspan>'
+            f'<tspan dx="6" fill="{t["ink_subtle"]}">·</tspan>'
+            f'<tspan dx="6">{e_tag_label}</tspan>'
+        )
 
     return f"""<svg xmlns="http://www.w3.org/2000/svg" width="450" height="{svg_h}" viewBox="0 0 450 {svg_h}" fill="none" role="img" aria-label="{e_title}">
   <defs>
@@ -458,8 +481,8 @@ def make_project_card(mode: str, proj: dict) -> str:
     <text x="45" y="31" class="mono" font-size="9.8" fill="{t['ink_muted']}">{e_repo}</text>
   </g>
 
-  <rect x="{badge_x}" y="{y0 + 23}" width="{badge_w}" height="21" rx="6" fill="{t['pill_bg']}" stroke="{t['pill_border']}" stroke-width="1" />
-  <text x="{badge_x + badge_w / 2:.1f}" y="{y0 + 37}" text-anchor="middle" class="mono" font-size="9.4" font-weight="500" fill="{t['pill_text']}">{e_badge}</text>
+  <rect x="{badge_x}" y="{y0 + 23}" width="{badge_w}" height="21" rx="6" fill="{pill_bg}" stroke="{pill_border}" stroke-width="1" />
+  <text x="{badge_x + badge_w / 2:.1f}" y="{y0 + 37}" text-anchor="middle" class="mono" font-size="9.4" font-weight="500" fill="{pill_text}">{e_badge}</text>
   <path d="M{x0 + card_w - 27} {y0 + 29.5} H{x0 + card_w - 20} V{y0 + 36.5} M{x0 + card_w - 20.4} {y0 + 29.9} L{x0 + card_w - 27.5} {y0 + 37}" stroke="{t['ink_subtle']}" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
 
   <text x="{x0 + 20}" y="{y0 + 78}" class="sans" font-size="12.5" font-weight="450" fill="{t['ink_primary']}" opacity="0.92">{e_desc_en}</text>
@@ -471,9 +494,7 @@ def make_project_card(mode: str, proj: dict) -> str:
   <text x="{x0 + 34}" y="{y0 + 138.5}" class="mono" font-size="10.5" font-weight="500" fill="{t['ink_secondary']}">{e_lang}</text>
 
   <text x="{x0 + card_w - 20}" y="{y0 + 138.5}" text-anchor="end" class="mono" font-size="10.2" fill="{t['ink_muted']}">
-    <tspan fill="{t['star']}" font-weight="600">{xml_escape(stars_str)}</tspan>
-    <tspan dx="6" fill="{t['ink_subtle']}">·</tspan>
-    <tspan dx="6">{e_tag_label}</tspan>
+    {right_meta}
   </text>
 </svg>
 """
