@@ -1,6 +1,6 @@
-<svg xmlns="http://www.w3.org/2000/svg" width="900" height="26" viewBox="0 0 900 26" fill="none" role="img" aria-label="CONTRIBUTION GRAPH">
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="24" viewBox="0 0 900 24" fill="none" role="img" aria-label="CONTRIBUTION GRAPH">
   <defs>
-    <linearGradient id="rule-grad" x1="184" y1="0" x2="795" y2="0" gradientUnits="userSpaceOnUse">
+    <linearGradient id="rule-grad" x1="184" y1="0" x2="791" y2="0" gradientUnits="userSpaceOnUse">
       <stop offset="0%" stop-color="#cbd5e1" />
       <stop offset="50%" stop-color="#e2e8f0" />
       <stop offset="100%" stop-color="#cbd5e1" />
@@ -9,8 +9,8 @@
   <style>
     .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
   </style>
-  <text x="2" y="17" class="mono" font-size="11" font-weight="600" letter-spacing="1.2" fill="#0284c7">03</text>
-  <text x="21" y="17" class="mono" font-size="11" font-weight="500" letter-spacing="1.4" fill="#64748b">· CONTRIBUTION GRAPH</text>
-  <line x1="184" y1="13" x2="795" y2="13" stroke="url(#rule-grad)" stroke-width="1" />
-  <text x="898" y="17" text-anchor="end" class="mono" font-size="10" font-weight="500" letter-spacing="1.1" fill="#94a3b8">UPDATED DAILY</text>
+  <text x="2" y="16" class="mono" font-size="11" font-weight="600" letter-spacing="1.2" fill="#0284c7">03</text>
+  <text x="21" y="16" class="mono" font-size="11" font-weight="500" letter-spacing="1.4" fill="#64748b">· CONTRIBUTION GRAPH</text>
+  <line x1="184" y1="12" x2="791" y2="12" stroke="url(#rule-grad)" stroke-width="1" />
+  <text x="898" y="16" text-anchor="end" class="mono" font-size="10" font-weight="500" letter-spacing="1.0" fill="#94a3b8">UPDATED DAILY</text>
 </svg>
