@@ -1,0 +1,60 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="168" viewBox="0 0 450 168" fill="none" role="img" aria-label="telegram-media-downloader">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="7.5" y="1" width="442.0" height="166.0" rx="12" />
+    </clipPath>
+    <linearGradient id="card-bg" x1="7.5" y1="1" x2="7.5" y2="167" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0d1320" />
+    </linearGradient>
+    <linearGradient id="card-top-accent" x1="7.5" y1="1" x2="449.5" y2="1" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0" />
+      <stop offset="28%" stop-color="#38bdf8" stop-opacity="0.65" />
+      <stop offset="72%" stop-color="#38bdf8" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  </style>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="7.5" y="1" width="442.0" height="166.0" rx="12" fill="url(#card-bg)" />
+    <line x1="27.5" y1="1.5" x2="429.5" y2="1.5" stroke="url(#card-top-accent)" stroke-width="1.4" />
+  </g>
+
+  <!-- Card frame -->
+  <rect x="7.5" y="1" width="442.0" height="166.0" rx="12" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Header row -->
+  <g transform="translate(29.5, 22)">
+    <!-- Squircle icon badge -->
+    <rect x="0" y="0" width="34" height="34" rx="9" fill="#0f2238" stroke="#1e3a5f" stroke-width="1" />
+    <g transform="translate(8, 8)">
+      <path d="M9 2.5 V11.5 M5.5 8.5 L9 12 L12.5 8.5" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+      <path d="M3 13.2 V14.5 C3 15.3 3.7 16 4.5 16 H13.5 C14.3 16 15 15.3 15 14.5 V13.2" stroke="#38bdf8" stroke-width="1.5" stroke-linecap="round"/>
+    </g>
+
+    <!-- Repo title -->
+    <text x="46" y="15" class="sans" font-size="14.8" font-weight="650" letter-spacing="-0.25" fill="#f8fafc">telegram-media-downloader</text>
+    <text x="46" y="31" class="mono" font-size="10" fill="#64748b">swttttt/telegram-media-downloader</text>
+  </g>
+
+  <!-- Version / type pill + external arrow -->
+  <rect x="315.5" y="26" width="94" height="21" rx="6" fill="#172135" stroke="#26344d" stroke-width="1" />
+  <text x="362.5" y="40" text-anchor="middle" class="mono" font-size="9.5" font-weight="500" fill="#cbd5e1">CLI · v1.2.0</text>
+  <path d="M422.5 32.5 H429.5 V39.5 M429.1 32.9 L422.0 40" stroke="#475569" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+
+  <!-- Descriptions (EN + concise ZH) -->
+  <text x="29.5" y="84" class="sans" font-size="12.8" font-weight="450" fill="#f8fafc" opacity="0.92">Original-quality Telegram album &amp; discussion media downloader.</text>
+  <text x="29.5" y="106" class="sans" font-size="11.8" font-weight="400" fill="#94a3b8">原画质相册与评论区批量保存 · Win / Linux / macOS</text>
+
+  <!-- Bottom divider -->
+  <line x1="29.5" y1="126" x2="427.5" y2="126" stroke="#1e293b" stroke-width="1" />
+
+  <!-- Footer metadata -->
+  <circle cx="33.5" cy="146" r="4" fill="#38bdf8" />
+  <text x="43.5" y="149.5" class="mono" font-size="10.8" font-weight="500" fill="#94a3b8">Python</text>
+  <text x="427.5" y="149.5" text-anchor="end" class="mono" font-size="10.2" fill="#64748b">MTProto · Cross-Platform</text>
+</svg>

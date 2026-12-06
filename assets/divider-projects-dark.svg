@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="26" viewBox="0 0 900 26" fill="none" role="img" aria-label="SELECTED WORK">
+  <defs>
+    <linearGradient id="rule-grad" x1="146" y1="0" x2="809" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#334155" />
+      <stop offset="50%" stop-color="#1e293b" />
+      <stop offset="100%" stop-color="#334155" />
+    </linearGradient>
+  </defs>
+  <style>
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  </style>
+  <text x="2" y="17" class="mono" font-size="11" font-weight="600" letter-spacing="1.2" fill="#38bdf8">01</text>
+  <text x="21" y="17" class="mono" font-size="11" font-weight="500" letter-spacing="1.4" fill="#64748b">· SELECTED WORK</text>
+  <line x1="146" y1="13" x2="809" y2="13" stroke="url(#rule-grad)" stroke-width="1" />
+  <text x="898" y="17" text-anchor="end" class="mono" font-size="10" font-weight="500" letter-spacing="1.1" fill="#475569">02 PROJECTS</text>
+</svg>

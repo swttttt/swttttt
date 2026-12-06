@@ -1,0 +1,146 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="900" height="224" viewBox="0 0 900 224" fill="none" role="img" aria-label="swttttt — Building quiet, lightweight, privacy-first tools">
+  <defs>
+    <clipPath id="banner-clip">
+      <rect x="0.5" y="0.5" width="899" height="223" rx="14" />
+    </clipPath>
+    <linearGradient id="bg-grad" x1="0" y1="0" x2="900" y2="224" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="55%" stop-color="#f8fafc" />
+      <stop offset="100%" stop-color="#f1f5f9" />
+    </linearGradient>
+    <radialGradient id="glow-a" cx="78%" cy="22%" r="48%">
+      <stop offset="0%" stop-color="#38bdf8" stop-opacity="0.16" />
+      <stop offset="100%" stop-color="#38bdf8" stop-opacity="0" />
+    </radialGradient>
+    <radialGradient id="glow-b" cx="62%" cy="88%" r="42%">
+      <stop offset="0%" stop-color="#6366f1" stop-opacity="0.10" />
+      <stop offset="100%" stop-color="#6366f1" stop-opacity="0" />
+    </radialGradient>
+    <linearGradient id="top-sheen" x1="0" y1="0" x2="900" y2="0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0" />
+      <stop offset="30%" stop-color="#0284c7" stop-opacity="0.45" />
+      <stop offset="70%" stop-color="#4f46e5" stop-opacity="0.35" />
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0" />
+    </linearGradient>
+    <linearGradient id="wordmark-grad" x1="0" y1="68" x2="0" y2="118" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0f172a" />
+      <stop offset="68%" stop-color="#0f172a" />
+      <stop offset="100%" stop-color="#1e3a5f" />
+    </linearGradient>
+    <linearGradient id="prism-grad" x1="700" y1="54" x2="796" y2="170" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#0284c7" stop-opacity="0.22" />
+      <stop offset="100%" stop-color="#4f46e5" stop-opacity="0.06" />
+    </linearGradient>
+    <pattern id="dot-grid" width="24" height="24" patternUnits="userSpaceOnUse">
+      <circle cx="12" cy="12" r="1" fill="#cbd5e1" fill-opacity="0.45" />
+    </pattern>
+    <linearGradient id="grid-fade" x1="0" y1="0" x2="1" y2="0">
+      <stop offset="0%" stop-color="white" stop-opacity="0.15" />
+      <stop offset="55%" stop-color="white" stop-opacity="0.6" />
+      <stop offset="100%" stop-color="white" stop-opacity="0.95" />
+    </linearGradient>
+    <mask id="grid-mask">
+      <rect width="900" height="224" fill="url(#grid-fade)" />
+    </mask>
+  </defs>
+
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+    @keyframes pulseDot {
+      0%, 100% { opacity: 1; }
+      50% { opacity: 0.35; }
+    }
+    @keyframes glowDrift {
+      0%, 100% { opacity: 0.85; }
+      50% { opacity: 1; }
+    }
+    @keyframes orbitSlow {
+      from { transform: rotate(0deg); }
+      to { transform: rotate(360deg); }
+    }
+    .pulse-dot { animation: pulseDot 2.8s ease-in-out infinite; }
+    .ambient-glow { animation: glowDrift 7s ease-in-out infinite; }
+    .orbit-ring {
+      transform-origin: 748px 112px;
+      animation: orbitSlow 42s linear infinite;
+    }
+  </style>
+
+  <g clip-path="url(#banner-clip)">
+    <!-- Base surface -->
+    <rect width="900" height="224" fill="url(#bg-grad)" />
+
+    <!-- Subtle dot matrix -->
+    <rect width="900" height="224" fill="url(#dot-grid)" mask="url(#grid-mask)" />
+
+    <!-- Ambient glacier blooms -->
+    <rect class="ambient-glow" width="900" height="224" fill="url(#glow-a)" />
+    <rect width="900" height="224" fill="url(#glow-b)" />
+
+    <!-- Top edge highlight hairline -->
+    <line x1="60" y1="1" x2="840" y2="1" stroke="url(#top-sheen)" stroke-width="1.2" />
+
+    <!-- Subtle architectural corner registration marks -->
+    <g stroke="#94a3b8" stroke-width="1" opacity="0.45">
+      <path d="M22 18 H30 M26 14 V22" />
+      <path d="M870 18 H878 M874 14 V22" />
+      <path d="M22 206 H30 M26 202 V210" />
+      <path d="M870 206 H878 M874 202 V210" />
+    </g>
+
+    <!-- Right geometric precision emblem -->
+    <g transform="translate(0, 0)">
+      <!-- Subtle axis lines -->
+      <line x1="646" y1="112" x2="850" y2="112" stroke="#cbd5e1" stroke-width="0.75" stroke-dasharray="2 4" opacity="0.55" />
+      <line x1="748" y1="22" x2="748" y2="202" stroke="#cbd5e1" stroke-width="0.75" stroke-dasharray="2 4" opacity="0.55" />
+
+      <!-- Concentric orbital rings -->
+      <circle cx="748" cy="112" r="80" stroke="#cbd5e1" stroke-width="0.85" opacity="0.5" />
+      <circle cx="748" cy="112" r="56" stroke="#cbd5e1" stroke-width="0.85" stroke-dasharray="3 5" opacity="0.75" />
+      <circle cx="748" cy="112" r="34" stroke="#0284c7" stroke-width="0.9" stroke-opacity="0.32" />
+
+      <!-- Slowly orbiting satellite dot -->
+      <g class="orbit-ring">
+        <circle cx="748" cy="32" r="3.2" fill="#0284c7" />
+        <circle cx="748" cy="32" r="6.5" fill="#0284c7" fill-opacity="0.18" />
+        <circle cx="797" cy="140" r="2.2" fill="#4f46e5" fill-opacity="0.85" />
+      </g>
+
+      <!-- Layered glass diamond prism -->
+      <polygon points="748,68 786,112 748,156 710,112" fill="url(#prism-grad)" stroke="#0284c7" stroke-width="1" stroke-opacity="0.45" />
+      <polygon points="748,84 772,112 748,140 724,112" fill="#0284c7" fill-opacity="0.08" stroke="#0284c7" stroke-width="0.9" stroke-opacity="0.6" />
+      <polygon points="748,68 786,112 748,112" fill="#0284c7" fill-opacity="0.1" />
+      <circle cx="748" cy="112" r="3" fill="#0284c7" />
+    </g>
+
+    <!-- Left editorial content -->
+    <g transform="translate(52, 0)">
+      <!-- Eyebrow status pill -->
+      <rect x="0" y="34" width="236" height="24" rx="12" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1" />
+      <circle class="pulse-dot" cx="14" cy="46" r="3.2" fill="#0d9488" />
+      <text x="25" y="49.5" class="mono" font-size="10" font-weight="500" letter-spacing="1.1" fill="#334155">OPEN SOURCE · TOOLS &amp; PRIVACY</text>
+
+      <!-- Primary display handle -->
+      <text x="0" y="114" class="sans" font-size="48" font-weight="700" letter-spacing="-1.6" fill="url(#wordmark-grad)">swttttt</text>
+
+      <!-- Clean concise tagline -->
+      <text x="0" y="144" class="sans" font-size="14.5" font-weight="400" fill="#475569">Building quiet, lightweight, privacy-first utilities for the web &amp; desktop.</text>
+
+      <!-- Bottom metadata baseline -->
+      <line x1="0" y1="168" x2="490" y2="168" stroke="#e2e8f0" stroke-width="1" />
+      <text x="0" y="189" class="mono" font-size="10.5" letter-spacing="0.8" fill="#64748b">
+        <tspan fill="#0284c7" font-weight="600">FOCUS</tspan>
+        <tspan dx="10" fill="#94a3b8">/</tspan>
+        <tspan dx="10">BROWSER PRIVACY</tspan>
+        <tspan dx="10" fill="#94a3b8">·</tspan>
+        <tspan dx="10">CROSS-PLATFORM CLI</tspan>
+        <tspan dx="10" fill="#94a3b8">·</tspan>
+        <tspan dx="10">CLEAN ENGINEERING</tspan>
+      </text>
+    </g>
+  </g>
+
+  <!-- Crisp outer border -->
+  <rect x="0.5" y="0.5" width="899" height="223" rx="14" stroke="#e2e8f0" stroke-width="1" />
+</svg>
