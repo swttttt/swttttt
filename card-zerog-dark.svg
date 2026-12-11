@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="156" viewBox="0 0 450 156" fill="none" role="img" aria-label="ZeroG-AGY-Toolkit">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="0.5" y="1.0" width="442.0" height="154.0" rx="12" />
+    </clipPath>
+    <linearGradient id="card-bg" x1="0.5" y1="1.0" x2="0.5" y2="155.0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0d1320" />
+    </linearGradient>
+    <linearGradient id="card-top-accent" x1="0.5" y1="1.0" x2="442.5" y2="1.0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#818cf8" stop-opacity="0" />
+      <stop offset="28%" stop-color="#818cf8" stop-opacity="0.65" />
+      <stop offset="72%" stop-color="#818cf8" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#818cf8" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  </style>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="0.5" y="1.0" width="442.0" height="154.0" rx="12" fill="url(#card-bg)" />
+    <line x1="20.5" y1="1.5" x2="422.5" y2="1.5" stroke="url(#card-top-accent)" stroke-width="1.4" />
+  </g>
+
+  <rect x="0.5" y="1.0" width="442.0" height="154.0" rx="12" stroke="#1e293b" stroke-width="1" />
+
+  <g transform="translate(20.5, 20.0)">
+    <rect x="0" y="0" width="34" height="34" rx="9" fill="#1b1d3a" stroke="#312e81" stroke-width="1" />
+    <g transform="translate(8, 8)">
+      <circle cx="9" cy="9" r="6.2" stroke="#818cf8" stroke-width="1.4" stroke-dasharray="2.4 2.2"/>
+      <polygon points="9,4.2 13,9 9,13.8 5,9" fill="#818cf8" fill-opacity="0.2" stroke="#818cf8" stroke-width="1.35" stroke-linejoin="round"/>
+      <circle cx="9" cy="9" r="1.4" fill="#818cf8"/>
+    </g>
+    <text x="45" y="15" class="sans" font-size="14.6" font-weight="650" letter-spacing="-0.25" fill="#f8fafc">ZeroG-AGY-Toolkit</text>
+    <text x="45" y="31" class="mono" font-size="9.8" fill="#64748b">swttttt/ZeroG-AGY-Toolkit</text>
+  </g>
+
+  <rect x="290.5" y="24.0" width="112" height="21" rx="6" fill="#1b1d3a" stroke="#312e81" stroke-width="1" />
+  <text x="346.5" y="38.0" text-anchor="middle" class="mono" font-size="9.4" font-weight="500" fill="#818cf8">PINNED · v0.6.9</text>
+  <path d="M415.5 30.5 H422.5 V37.5 M422.1 30.9 L415.0 38.0" stroke="#475569" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+
+  <text x="20.5" y="79.0" class="sans" font-size="12.5" font-weight="450" fill="#f8fafc" opacity="0.92">Local-first enhancement toolkit for Google Antigravity IDE.</text>
+  <text x="20.5" y="99.0" class="sans" font-size="11.5" font-weight="400" fill="#94a3b8">Google Antigravity 本地增强工具箱 · 额度、上下文与窗口增强</text>
+
+  <line x1="20.5" y1="117.0" x2="422.5" y2="117.0" stroke="#1e293b" stroke-width="1" />
+
+  <circle cx="24.5" cy="136.0" r="3.8" fill="#60a5fa" />
+  <text x="34.5" y="139.5" class="mono" font-size="10.5" font-weight="500" fill="#94a3b8">TypeScript</text>
+
+  <text x="422.5" y="139.5" text-anchor="end" class="mono" font-size="10.2" fill="#64748b">
+    <tspan fill="#fbbf24" font-weight="600">★ 44</tspan><tspan dx="6" fill="#475569">·</tspan><tspan dx="6">Local-First</tspan>
+  </text>
+</svg>

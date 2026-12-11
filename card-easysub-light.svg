@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="165" viewBox="0 0 450 165" fill="none" role="img" aria-label="EasySub">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="7.5" y="10.0" width="442.0" height="154.0" rx="12" />
+    </clipPath>
+    <linearGradient id="card-bg" x1="7.5" y1="10.0" x2="7.5" y2="164.0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#ffffff" />
+      <stop offset="100%" stop-color="#f8fafc" />
+    </linearGradient>
+    <linearGradient id="card-top-accent" x1="7.5" y1="10.0" x2="449.5" y2="10.0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#059669" stop-opacity="0" />
+      <stop offset="28%" stop-color="#059669" stop-opacity="0.65" />
+      <stop offset="72%" stop-color="#059669" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#059669" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  </style>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="7.5" y="10.0" width="442.0" height="154.0" rx="12" fill="url(#card-bg)" />
+    <line x1="27.5" y1="10.5" x2="429.5" y2="10.5" stroke="url(#card-top-accent)" stroke-width="1.4" />
+  </g>
+
+  <rect x="7.5" y="10.0" width="442.0" height="154.0" rx="12" stroke="#e2e8f0" stroke-width="1" />
+
+  <g transform="translate(27.5, 29.0)">
+    <rect x="0" y="0" width="34" height="34" rx="9" fill="#ecfdf5" stroke="#a7f3d0" stroke-width="1" />
+    <g transform="translate(8, 8)">
+      <rect x="2" y="3.5" width="14" height="11" rx="2.2" stroke="#059669" stroke-width="1.45"/>
+      <path d="M5 9.5 H9.5 M11.5 9.5 H13 M5 12 H7.2 M9.2 12 H13" stroke="#059669" stroke-width="1.45" stroke-linecap="round"/>
+    </g>
+    <text x="45" y="15" class="sans" font-size="14.6" font-weight="650" letter-spacing="-0.25" fill="#0f172a">EasySub</text>
+    <text x="45" y="31" class="mono" font-size="9.8" fill="#64748b">llwhitecola/EasySub</text>
+  </g>
+
+  <rect x="310.5" y="33.0" width="99" height="21" rx="6" fill="#f1f5f9" stroke="#e2e8f0" stroke-width="1" />
+  <text x="360.0" y="47.0" text-anchor="middle" class="mono" font-size="9.4" font-weight="500" fill="#334155">GUI · v1.9.25</text>
+  <path d="M422.5 39.5 H429.5 V46.5 M429.1 39.9 L422.0 47.0" stroke="#94a3b8" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+
+  <text x="27.5" y="88.0" class="sans" font-size="12.5" font-weight="450" fill="#0f172a" opacity="0.92">Zero-friction Windows bilingual ASS &amp; Blu-ray PGS subtitle studio.</text>
+  <text x="27.5" y="108.0" class="sans" font-size="11.5" font-weight="400" fill="#475569">零门槛双语字幕工坊 · 声波打轴 · AI 精翻 · 蓝光 SUP 压制</text>
+
+  <line x1="27.5" y1="126.0" x2="429.5" y2="126.0" stroke="#e2e8f0" stroke-width="1" />
+
+  <circle cx="31.5" cy="145.0" r="3.8" fill="#0284c7" />
+  <text x="41.5" y="148.5" class="mono" font-size="10.5" font-weight="500" fill="#475569">Python</text>
+
+  <text x="429.5" y="148.5" text-anchor="end" class="mono" font-size="10.2" fill="#64748b">
+    <tspan fill="#d97706" font-weight="600">★ 1</tspan><tspan dx="6" fill="#94a3b8">·</tspan><tspan dx="6">Subtitle Studio</tspan>
+  </text>
+</svg>
