@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="450" height="165" viewBox="0 0 450 165" fill="none" role="img" aria-label="ClearViewBlocker">
+  <defs>
+    <clipPath id="card-clip">
+      <rect x="0.5" y="10.0" width="442.0" height="154.0" rx="12" />
+    </clipPath>
+    <linearGradient id="card-bg" x1="0.5" y1="10.0" x2="0.5" y2="164.0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#111827" />
+      <stop offset="100%" stop-color="#0d1320" />
+    </linearGradient>
+    <linearGradient id="card-top-accent" x1="0.5" y1="10.0" x2="442.5" y2="10.0" gradientUnits="userSpaceOnUse">
+      <stop offset="0%" stop-color="#2dd4bf" stop-opacity="0" />
+      <stop offset="28%" stop-color="#2dd4bf" stop-opacity="0.65" />
+      <stop offset="72%" stop-color="#2dd4bf" stop-opacity="0.2" />
+      <stop offset="100%" stop-color="#2dd4bf" stop-opacity="0" />
+    </linearGradient>
+  </defs>
+  <style>
+    .sans { font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', 'Helvetica Neue', Arial, 'PingFang SC', 'Microsoft YaHei', sans-serif; }
+    .mono { font-family: ui-monospace, SFMono-Regular, 'SF Mono', Menlo, Consolas, 'Liberation Mono', monospace; }
+  </style>
+
+  <g clip-path="url(#card-clip)">
+    <rect x="0.5" y="10.0" width="442.0" height="154.0" rx="12" fill="url(#card-bg)" />
+    <line x1="20.5" y1="10.5" x2="422.5" y2="10.5" stroke="url(#card-top-accent)" stroke-width="1.4" />
+  </g>
+
+  <rect x="0.5" y="10.0" width="442.0" height="154.0" rx="12" stroke="#1e293b" stroke-width="1" />
+
+  <g transform="translate(20.5, 29.0)">
+    <rect x="0" y="0" width="34" height="34" rx="9" fill="#0f292e" stroke="#164e54" stroke-width="1" />
+    <g transform="translate(8, 8)">
+      <path d="M9 1.5 L15.5 4.2 V9 C15.5 12.9 12.8 15.7 9 17 C5.2 15.7 2.5 12.9 2.5 9 V4.2 Z" stroke="#2dd4bf" stroke-width="1.5" stroke-linejoin="round"/>
+      <path d="M6.3 9.2 L8.2 11.1 L12 7.2" stroke="#2dd4bf" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"/>
+    </g>
+    <text x="45" y="15" class="sans" font-size="14.6" font-weight="650" letter-spacing="-0.25" fill="#f8fafc">ClearViewBlocker</text>
+    <text x="45" y="31" class="mono" font-size="9.8" fill="#64748b">swttttt/ClearViewBlocker</text>
+  </g>
+
+  <rect x="309.5" y="33.0" width="93" height="21" rx="6" fill="#172135" stroke="#26344d" stroke-width="1" />
+  <text x="356.0" y="47.0" text-anchor="middle" class="mono" font-size="9.4" font-weight="500" fill="#cbd5e1">MV3 · v0.2.0</text>
+  <path d="M415.5 39.5 H422.5 V46.5 M422.1 39.9 L415.0 47.0" stroke="#475569" stroke-width="1.35" stroke-linecap="round" stroke-linejoin="round" />
+
+  <text x="20.5" y="88.0" class="sans" font-size="12.5" font-weight="450" fill="#f8fafc" opacity="0.92">Privacy-first YouTube &amp; web ad blocker for Chromium &amp; Firefox.</text>
+  <text x="20.5" y="108.0" class="sans" font-size="11.5" font-weight="400" fill="#94a3b8">轻量零遥测 · 油管与网页广告屏蔽及跟踪拦截扩展</text>
+
+  <line x1="20.5" y1="126.0" x2="422.5" y2="126.0" stroke="#1e293b" stroke-width="1" />
+
+  <circle cx="24.5" cy="145.0" r="3.8" fill="#facc15" />
+  <text x="34.5" y="148.5" class="mono" font-size="10.5" font-weight="500" fill="#94a3b8">JavaScript</text>
+
+  <text x="422.5" y="148.5" text-anchor="end" class="mono" font-size="10.2" fill="#64748b">
+    <tspan fill="#fbbf24" font-weight="600">★ 4</tspan><tspan dx="6" fill="#475569">·</tspan><tspan dx="6">Zero Telemetry</tspan>
+  </text>
+</svg>
